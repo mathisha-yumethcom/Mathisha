@@ -1,0 +1,6 @@
+{
+  "name": "VoxLink",
+  "description": "Real-time, offline walkie talkie using local Wi-Fi for team communication",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
